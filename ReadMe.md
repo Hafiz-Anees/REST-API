@@ -60,7 +60,7 @@ Frontend displays data
 
 👉 **API Endpoint:**
 
-[https://yourusername.pythonanywhere.com/api/items/](https://hafizanees.pythonanywhere.com/api/items/)
+[https://hafizanees.pythonanywhere.com/api/items/](https://hafizanees.pythonanywhere.com/api/items/)
 
 
 
